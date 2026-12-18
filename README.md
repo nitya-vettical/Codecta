@@ -362,6 +362,52 @@ Open the Vite URL shown in the terminal, usually:
 ```text
 http://localhost:5173
 ```
+## Testcases
+
+### 1. Test 1 : Normal Python Code
+
+def calculate_average(numbers):
+    total = 0
+
+    for num in numbers:
+        total += num
+
+    average = total / len(numbers)
+
+    return average
+
+
+marks = [80, 90, 85, 95]
+
+result = calculate_average(marks)
+
+print("Average:", result)
+
+### 2. Test 2: Unsafe Code
+
+import os
+
+print("Trying to access the system")
+
+### 3. Test 3: Static Analysis
+
+def calculate_sum(numbers):
+    total = 0
+    unused_variable = 100
+
+    for num in numbers:
+        total += num
+
+    return total
+
+    print("This will never execute")
+
+
+numbers = [1, 2, 3, 4]
+
+print(calculate_sum(numbers))
+
+print(undefined_variable)
 
 ## Limitations
 
